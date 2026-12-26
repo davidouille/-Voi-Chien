@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#132f29">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><meta name="apple-mobile-web-app-title" content="Voi Chiến">
+<title>Viet vs Tourist · Voi Chiến · v001</title>
+<style>
+*{box-sizing:border-box;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:radial-gradient(#466856,#0a211c);height:100vh;height:100dvh;display:grid;place-items:center;overflow:hidden;font: bold 16px system-ui,sans-serif;color:#123e38}
+main{position:relative;width:min(100vw,58dvh);height:min(100dvh,222vw);background:url(lake.webp) center/100% 100%;container-type:size;box-shadow:0 0 40px #0006}
+canvas,section{position:absolute;inset:0;width:100%;height:100%}
+section{display:grid;place-items:center;background:#031d18a3}
+[hidden]{display:none}
+article{width:min(87cqw,49cqh);font-size:min(5.6cqw,3.13cqh);text-align:center;background:radial-gradient(#fff8dc,#f2d49b);border:solid .32em #d59c47;border-radius:1em;outline:2px solid #462913;box-shadow:inset 0 0 0 2px #703e18,inset 0 0 0 5px #ffe2a1,inset 0 0 0 6px #b08645,0 10px 28px #0006;padding:1em;line-height:1.15}
+h1{margin:0;font:900 1.85em Georgia,serif;color:#8b2516;letter-spacing:-.04em;text-shadow:0 2px #fff4d5}
+header{font-size:.7em;letter-spacing:.19em;text-transform:uppercase}
+small{display:block;font-size:max(11px,.62em);font-weight:600;opacity:.86;margin-top:.18em;letter-spacing:.03em}
+h2{color:#892419;margin:.45em 0 .12em;font-size:1.23em}
+hr{border:0;height:2px;background:linear-gradient(90deg,transparent,#aa6d2a,transparent);margin:.54em}
+button{display:block;width:100%;font:inherit;color:#fff9df;background:#466824;border:2px solid #243813;border-radius:.7em;margin-top:.6em;padding:.45em .1em;box-shadow:0 3px #543817;cursor:pointer}
+button:last-child:not(.money){background:#a74321;border-color:#612810}
+button:active{transform:translateY(2px);box-shadow:none}
+.money{aspect-ratio:5.1;border:0;border-radius:.25em;padding:0;background:url(notes.webp) center var(--y)/102% 316%;box-shadow:0 2px 4px #4f300c66;outline:1px solid #946223}
+footer{font-size:.56em;margin-top:1.2em}
+footer small{font-size:.93em}
+</style>
+<img hidden id="lake" src="lake.webp"><main><canvas width="900" height="1720"></canvas><section><article></article></section></main>
+<script src="game.js"></script></html>
